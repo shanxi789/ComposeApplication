@@ -6,6 +6,34 @@
 
 ---
 
+## 界面预览
+
+### 首页
+
+按日查看账单列表，展示当日收入、支出与结余汇总。
+
+![首页](docs/screenshots/home.png)
+
+### 我的
+
+累计与本月统计、支出分类排行，以及数据管理与关于入口。
+
+![我的](docs/screenshots/profile.png)
+
+### 记一笔
+
+新增或编辑账单，支持收入/支出切换、分类选择与金额校验。
+
+![记一笔](docs/screenshots/add_record.png)
+
+### 日期选择
+
+点击顶部日期打开日历，选择任意一天查看对应账单。
+
+![日期选择](docs/screenshots/date_picker.png)
+
+---
+
 ## 功能概览
 
 | 模块 | 说明 |
@@ -82,6 +110,8 @@ ComposeApplication/                 # 项目根目录
 ├── build.gradle.kts                # 根工程构建脚本（声明子模块插件）
 ├── settings.gradle.kts             # 工程设置，包含 `:app` 模块
 ├── gradle.properties               # Gradle / Android 全局属性
+├── docs/
+│   └── screenshots/                # README 界面截图资源
 ├── .idea/                          # Android Studio / IDEA 工程配置（本地）
 ├── .kotlin/                        # Kotlin 编译缓存（本地，可忽略）
 └── README.md                       # 本说明文件
